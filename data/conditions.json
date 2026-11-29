@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T18:53:35.409Z",
+  "fetchedAt": "2026-11-29T00:33:11.425Z",
   "sources": {
     "liveResults": "https://secure.toronto.ca/opendata/adv/beach_results/v1",
     "waterQuality": "https://open.toronto.ca/dataset/toronto-beaches-water-quality/",
@@ -88,9 +88,9 @@
       "rain48hMm": 25.4,
       "aqi": {
         "value": 21,
-        "dominantPollutant": "o3",
+        "dominantPollutant": "pm25",
         "station": "Mississauga, Ontario, Canada",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "sunnyside": {
@@ -169,10 +169,10 @@
       "buoy": null,
       "rain48hMm": 25.4,
       "aqi": {
-        "value": 9,
+        "value": 12,
         "dominantPollutant": "o3",
         "station": "Toronto Downtown, Ontario, Canada",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "hanlans-point": {
@@ -251,10 +251,10 @@
       "buoy": null,
       "rain48hMm": 21.7,
       "aqi": {
-        "value": 34,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "gibraltar-point": {
@@ -333,10 +333,10 @@
       "buoy": null,
       "rain48hMm": 21.7,
       "aqi": {
-        "value": 34,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "centre-island": {
@@ -415,10 +415,10 @@
       "buoy": null,
       "rain48hMm": 21.7,
       "aqi": {
-        "value": 34,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "wards-island": {
@@ -497,10 +497,10 @@
       "buoy": null,
       "rain48hMm": 20.4,
       "aqi": {
-        "value": 34,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "cherry": {
@@ -579,10 +579,10 @@
       "buoy": null,
       "rain48hMm": 20.4,
       "aqi": {
-        "value": 34,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "woodbine": {
@@ -661,10 +661,10 @@
       "buoy": null,
       "rain48hMm": 21.8,
       "aqi": {
-        "value": 34,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "kew-balmy": {
@@ -741,16 +741,16 @@
         "waterClarity": "Clear"
       },
       "buoy": {
-        "waterTemp": 6.1,
-        "time": "2026-11-28T17:31:00.000Z",
+        "waterTemp": 6,
+        "time": "2026-11-28T23:11:00.000Z",
         "site": "Kew-Balmy Beach"
       },
       "rain48hMm": 24.9,
       "aqi": {
-        "value": 34,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "bluffers": {
@@ -829,10 +829,10 @@
       "buoy": null,
       "rain48hMm": 26.6,
       "aqi": {
-        "value": 34,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     },
     "rouge": {
@@ -842,10 +842,10 @@
       "buoy": null,
       "rain48hMm": 18.9,
       "aqi": {
-        "value": 34,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-11-28T10:00:00-05:00"
+        "time": "2026-11-28T16:00:00-05:00"
       }
     }
   }
