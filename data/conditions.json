@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T23:17:40.275Z",
+  "fetchedAt": "2026-12-07T07:57:33.539Z",
   "sources": {
     "liveResults": "https://secure.toronto.ca/opendata/adv/beach_results/v1",
     "waterQuality": "https://open.toronto.ca/dataset/toronto-beaches-water-quality/",
@@ -85,12 +85,12 @@
         "waterClarity": "Debris"
       },
       "buoy": null,
-      "rain48hMm": 4.4,
+      "rain48hMm": 5.8,
       "aqi": {
-        "value": 16,
+        "value": 18,
         "dominantPollutant": "o3",
         "station": "Mississauga, Ontario, Canada",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "sunnyside": {
@@ -167,12 +167,12 @@
         "waterClarity": "Algae"
       },
       "buoy": null,
-      "rain48hMm": 4.4,
+      "rain48hMm": 7.6,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto Downtown, Ontario, Canada",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "hanlans-point": {
@@ -249,12 +249,12 @@
         "waterClarity": "Cloudy, green, relatively clear"
       },
       "buoy": null,
-      "rain48hMm": 5.9,
+      "rain48hMm": 5.4,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "gibraltar-point": {
@@ -331,12 +331,12 @@
         "waterClarity": "Cloudy"
       },
       "buoy": null,
-      "rain48hMm": 5.9,
+      "rain48hMm": 5.4,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "centre-island": {
@@ -413,12 +413,12 @@
         "waterClarity": "Cloudy"
       },
       "buoy": null,
-      "rain48hMm": 5.9,
+      "rain48hMm": 5.4,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "wards-island": {
@@ -495,12 +495,12 @@
         "waterClarity": "Murky"
       },
       "buoy": null,
-      "rain48hMm": 5.9,
+      "rain48hMm": 3.7,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "cherry": {
@@ -581,12 +581,12 @@
         "time": "2026-12-05T15:21:00.000Z",
         "site": "Cherry Beach"
       },
-      "rain48hMm": 5.9,
+      "rain48hMm": 3.7,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "woodbine": {
@@ -663,12 +663,12 @@
         "waterClarity": "Clear"
       },
       "buoy": null,
-      "rain48hMm": 5.6,
+      "rain48hMm": 4.4,
       "aqi": {
-        "value": 21,
-        "dominantPollutant": "pm25",
+        "value": 18,
+        "dominantPollutant": "o3",
         "station": "Toronto",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "kew-balmy": {
@@ -746,15 +746,15 @@
       },
       "buoy": {
         "waterTemp": 6.6,
-        "time": "2026-12-06T22:10:00.000Z",
+        "time": "2026-12-07T05:30:00.000Z",
         "site": "Kew-Balmy Beach"
       },
-      "rain48hMm": 5.8,
+      "rain48hMm": 3.1,
       "aqi": {
         "value": 17,
-        "dominantPollutant": "pm25",
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "bluffers": {
@@ -831,12 +831,12 @@
         "waterClarity": "Murky"
       },
       "buoy": null,
-      "rain48hMm": 5.8,
+      "rain48hMm": 4,
       "aqi": {
         "value": 17,
-        "dominantPollutant": "pm25",
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     },
     "rouge": {
@@ -844,12 +844,12 @@
       "waterQuality": null,
       "observations": null,
       "buoy": null,
-      "rain48hMm": 8.3,
+      "rain48hMm": 13.8,
       "aqi": {
         "value": 17,
-        "dominantPollutant": "pm25",
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-06T17:00:00-05:00"
+        "time": "2026-12-07T01:00:00-05:00"
       }
     }
   }
