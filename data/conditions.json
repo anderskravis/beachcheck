@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T20:46:09.768Z",
+  "fetchedAt": "2026-12-12T11:00:58.388Z",
   "sources": {
     "liveResults": "https://secure.toronto.ca/opendata/adv/beach_results/v1",
     "waterQuality": "https://open.toronto.ca/dataset/toronto-beaches-water-quality/",
@@ -90,7 +90,7 @@
         "value": 21,
         "dominantPollutant": "pm25",
         "station": "Mississauga, Ontario, Canada",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "sunnyside": {
@@ -169,10 +169,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
-        "dominantPollutant": "pm25",
+        "value": 6,
+        "dominantPollutant": "o3",
         "station": "Toronto Downtown, Ontario, Canada",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "hanlans-point": {
@@ -251,10 +251,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "gibraltar-point": {
@@ -333,10 +333,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "centre-island": {
@@ -415,10 +415,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "wards-island": {
@@ -497,10 +497,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "cherry": {
@@ -579,10 +579,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "woodbine": {
@@ -661,10 +661,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 59,
+        "value": 17,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "kew-balmy": {
@@ -741,16 +741,16 @@
         "waterClarity": "Clear"
       },
       "buoy": {
-        "waterTemp": 7.2,
-        "time": "2026-12-11T19:29:00.000Z",
+        "waterTemp": 6.3,
+        "time": "2026-12-12T09:49:00.000Z",
         "site": "Kew-Balmy Beach"
       },
       "rain48hMm": 0,
       "aqi": {
-        "value": 55,
-        "dominantPollutant": "pm25",
+        "value": 2,
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "bluffers": {
@@ -829,10 +829,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 55,
-        "dominantPollutant": "pm25",
+        "value": 2,
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     },
     "rouge": {
@@ -842,10 +842,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 55,
-        "dominantPollutant": "pm25",
+        "value": 2,
+        "dominantPollutant": "o3",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-11T11:00:00-05:00"
+        "time": "2026-12-12T05:00:00-05:00"
       }
     }
   }
