@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T09:40:44.614Z",
+  "fetchedAt": "2026-12-17T16:29:57.973Z",
   "sources": {
     "liveResults": "https://secure.toronto.ca/opendata/adv/beach_results/v1",
     "waterQuality": "https://open.toronto.ca/dataset/toronto-beaches-water-quality/",
@@ -87,10 +87,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 61,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Mississauga, Ontario, Canada",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "sunnyside": {
@@ -169,10 +169,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto Downtown, Ontario, Canada",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "hanlans-point": {
@@ -251,10 +251,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "gibraltar-point": {
@@ -333,10 +333,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "centre-island": {
@@ -415,10 +415,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "wards-island": {
@@ -497,10 +497,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "cherry": {
@@ -579,10 +579,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "woodbine": {
@@ -661,10 +661,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 65,
+        "value": 68,
         "dominantPollutant": "pm25",
         "station": "Toronto",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "kew-balmy": {
@@ -742,15 +742,15 @@
       },
       "buoy": {
         "waterTemp": 5.4,
-        "time": "2026-12-17T05:29:00.000Z",
+        "time": "2026-12-17T15:09:00.000Z",
         "site": "Kew-Balmy Beach"
       },
       "rain48hMm": 0,
       "aqi": {
-        "value": 57,
+        "value": 72,
         "dominantPollutant": "pm25",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "bluffers": {
@@ -829,10 +829,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 57,
+        "value": 72,
         "dominantPollutant": "pm25",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     },
     "rouge": {
@@ -842,10 +842,10 @@
       "buoy": null,
       "rain48hMm": 0,
       "aqi": {
-        "value": 57,
+        "value": 72,
         "dominantPollutant": "pm25",
         "station": "Toronto East, Ontario, Canada",
-        "time": "2026-12-17T04:00:00-05:00"
+        "time": "2026-12-17T11:00:00-05:00"
       }
     }
   }
